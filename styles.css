@@ -124,10 +124,10 @@ a {
 }
 
 /* ---------- Page Layout ---------- */
-.social h2 {
+.socials h2 {
   float: left;
 }
-.social {
+.socials {
   float: left;
 }
 
@@ -142,7 +142,7 @@ a {
 
 .projcomp {
   background-color: #EF3E42;
-  width: 24%;
+  width: 20%;
   padding: 5px;
   margin: 5px;
   text-align: center;
